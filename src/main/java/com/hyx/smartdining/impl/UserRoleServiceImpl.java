@@ -1,4 +1,4 @@
-package com.hyx.smartdining.service.impl;
+package com.hyx.smartdining.impl;
 
 import com.baomidou.mybatisplus.extension.service.impl.ServiceImpl;
 import com.hyx.smartdining.mapper.UserRoleMapper;
